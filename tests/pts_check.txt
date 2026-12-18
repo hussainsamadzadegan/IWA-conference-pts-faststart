@@ -1,0 +1,7 @@
+-DDESKTOP
+Remote participant: PTS | producer PTS enabled | jitter=10000ms | faststart=3 packets | sink=fakesink | audio/video sync=off
+PASS video released after three consecutive packets, sink sync=false, jitter=10000ms, appsrc delta=66667000 ns
+PASS audio released after three consecutive packets, sink sync=false, jitter=10000ms, appsrc delta=20000000 ns
+-DPHONE
+PASS video released after three consecutive packets, sink sync=false, jitter=10000ms, appsrc delta=66667000 ns
+PASS audio released after three consecutive packets, sink sync=false, jitter=10000ms, appsrc delta=20000000 ns
